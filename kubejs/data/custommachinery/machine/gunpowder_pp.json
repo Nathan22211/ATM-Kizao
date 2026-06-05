@@ -1,0 +1,81 @@
+{
+  "name": {
+    "text": {
+      "translate": "Gunpowder Power Plant"
+    }
+  },
+  "appearance": {
+    "mining_level": "minecraft:needs_stone_tool"
+  },
+  "components": [
+    {
+      "type": "custommachinery:energy",
+      "config": {
+        "output": true,
+        "TOP": "INPUT",
+        "BOTTOM": "INPUT",
+        "FRONT": "INPUT",
+        "RIGHT": "OUTPUT",
+        "BACK": "OUTPUT",
+        "LEFT": "OUTPUT"
+      },
+      "capacity": 10000,
+      "max_input": 0
+    },
+    {
+      "type": "custommachinery:item",
+      "whitelist": [
+        "#c:gunpowders",
+        "minecraft:tnt"
+      ],
+      "config": {
+        "TOP": "INPUT",
+        "BOTTOM": "INPUT",
+        "FRONT": "INPUT",
+        "RIGHT": "INPUT",
+        "BACK": "INPUT",
+        "LEFT": "INPUT",
+        "input": true
+      },
+      "id": "input",
+      "mode": "input"
+    }
+  ],
+  "gui": [
+    {
+      "type": "custommachinery:background",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "type": "custommachinery:energy",
+      "x": 147,
+      "y": 32
+    },
+    {
+      "type": "custommachinery:player_inventory",
+      "x": 51,
+      "y": 116
+    },
+    {
+      "type": "custommachinery:progress",
+      "x": 114,
+      "y": 51
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input",
+      "x": 92,
+      "y": 50,
+      "ghost": {
+        "items": {
+          "item": "minecraft:gunpowder"
+        }
+      }
+    }
+  ],
+  "processor": {
+    "type": "custommachinery:machine",
+    "cooldown": 10
+  }
+}

@@ -1,0 +1,79 @@
+{
+  "name": {
+    "text": "Fuel Oven"
+  },
+  "tooltips": [
+    "Cooks food using furnace fuels (slower than a smoker).",
+    "Upgrade to a brick furnace for smoker-speed cooking."
+  ],
+  "appearance": {
+    "mining_level": "minecraft:needs_stone_tool",
+    "block": "minecraft:smoker",
+    "running": {
+      "block": "minecraft:smoker[lit=true]",
+      "light": 13
+    }
+  },
+  "components": [
+    {
+      "type": "custommachinery:item",
+      "id": "input",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item_fuel",
+      "id": "fuel",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "output",
+      "mode": "output"
+    }
+  ],
+  "gui": [
+    {
+      "type": "custommachinery:background",
+      "width": 172,
+      "height": 160
+    },
+    {
+      "type": "custommachinery:fuel",
+      "x": 43,
+      "y": 40
+    },
+    {
+      "type": "custommachinery:player_inventory",
+      "x": 5,
+      "y": 78
+    },
+    {
+      "type": "custommachinery:progress",
+      "x": 74,
+      "y": 39
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input",
+      "x": 41,
+      "y": 19
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "fuel",
+      "x": 41,
+      "y": 55
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "output",
+      "x": 112,
+      "y": 32,
+      "width": 30,
+      "height": 30
+    }
+  ],
+  "processor": {
+    "type": "custommachinery:machine"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "parent": "kubejs:the_beginning/root",
+  "criteria": {
+    "has_flint": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:flint",
+            "count": 3
+          }
+        ]
+      }
+    },
+    "has_stick": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:stick"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.kubejs.the_beginning.gather_supplies.description"
+    },
+    "frame": "task",
+    "icon": {
+      "count": 1,
+      "id": "minecraft:flint"
+    },
+    "title": {
+      "translate": "advancement.kubejs.the_beginning.gather_supplies.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_flint",
+      "has_stick"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

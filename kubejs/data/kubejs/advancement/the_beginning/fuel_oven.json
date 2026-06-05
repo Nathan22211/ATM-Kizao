@@ -1,0 +1,40 @@
+{
+  "parent": "kubejs:the_beginning/gather_cobblestone",
+  "criteria": {
+    "has_fuel_oven": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "custommachinery:custom_machine_item",
+            "components": {
+              "custommachinery:machine": "custommachinery:fuel_furnace"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.kubejs.the_beginning.fuel_oven.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "custommachinery:custom_machine_item",
+      "components": {
+        "custommachinery:machine": "custommachinery:fuel_furnace"
+      }
+    },
+    "title": {
+      "translate": "advancement.kubejs.the_beginning.fuel_oven.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_fuel_oven"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

@@ -1,0 +1,72 @@
+{
+  "name": {
+    "text": "Electric Blast Furnace"
+  },
+  "tooltips": [
+    "Smelts ores and metals using Forge Energy.",
+    "Mirrors vanilla blast furnace recipes (advanced ores)."
+  ],
+  "appearance": {
+    "mining_level": "minecraft:needs_stone_tool",
+    "block": "minecraft:blast_furnace",
+    "running": {
+      "block": "minecraft:blast_furnace[lit=true]",
+      "light": 13
+    }
+  },
+  "components": [
+    {
+      "type": "custommachinery:energy",
+      "capacity": 50000,
+      "max_input": 512,
+      "max_output": 0
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "input",
+      "mode": "input"
+    },
+    {
+      "type": "custommachinery:item",
+      "id": "output",
+      "mode": "output"
+    }
+  ],
+  "gui": [
+    {
+      "type": "custommachinery:background",
+      "width": 256,
+      "height": 192
+    },
+    {
+      "type": "custommachinery:energy",
+      "x": 147,
+      "y": 32
+    },
+    {
+      "type": "custommachinery:player_inventory",
+      "x": 51,
+      "y": 116
+    },
+    {
+      "type": "custommachinery:progress",
+      "x": 114,
+      "y": 51
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "input",
+      "x": 92,
+      "y": 50
+    },
+    {
+      "type": "custommachinery:slot",
+      "id": "output",
+      "x": 134,
+      "y": 50
+    }
+  ],
+  "processor": {
+    "type": "custommachinery:machine"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "parent": "kubejs:the_beginning/flint_axe",
+  "criteria": {
+    "has_logs": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "tag": "minecraft:logs"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.kubejs.the_beginning.chop_wood.description"
+    },
+    "frame": "task",
+    "icon": {
+      "count": 1,
+      "id": "minecraft:oak_log"
+    },
+    "title": {
+      "translate": "advancement.kubejs.the_beginning.chop_wood.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_logs"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

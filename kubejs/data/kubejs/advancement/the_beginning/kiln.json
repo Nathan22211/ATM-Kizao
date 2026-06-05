@@ -1,0 +1,46 @@
+{
+  "parent": "kubejs:the_beginning/gather_cobblestone",
+  "criteria": {
+    "has_kiln": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "clayworks:kiln"
+          }
+        ]
+      }
+    },
+    "has_packed_mud": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:packed_mud",
+            "count": 4
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.kubejs.the_beginning.kiln.description"
+    },
+    "frame": "goal",
+    "icon": {
+      "count": 1,
+      "id": "clayworks:kiln"
+    },
+    "title": {
+      "translate": "advancement.kubejs.the_beginning.kiln.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_kiln",
+      "has_packed_mud"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

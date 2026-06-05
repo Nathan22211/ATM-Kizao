@@ -1,0 +1,34 @@
+{
+  "parent": "kubejs:the_beginning/crafting_table",
+  "criteria": {
+    "has_flint_shovel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "primity:flint_shovel"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.kubejs.the_beginning.flint_shovel.description"
+    },
+    "frame": "task",
+    "icon": {
+      "count": 1,
+      "id": "primity:flint_shovel"
+    },
+    "title": {
+      "translate": "advancement.kubejs.the_beginning.flint_shovel.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_flint_shovel"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

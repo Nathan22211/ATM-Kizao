@@ -1,0 +1,35 @@
+{
+  "parent": "kubejs:the_beginning/flint_shovel",
+  "criteria": {
+    "has_packed_mud": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:packed_mud",
+            "count": 4
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.kubejs.the_beginning.gather_packed_mud.description"
+    },
+    "frame": "task",
+    "icon": {
+      "count": 1,
+      "id": "minecraft:packed_mud"
+    },
+    "title": {
+      "translate": "advancement.kubejs.the_beginning.gather_packed_mud.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_packed_mud"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

@@ -1,0 +1,35 @@
+{
+  "parent": "kubejs:the_beginning/flint_pickaxe",
+  "criteria": {
+    "has_cobblestone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "minecraft:cobblestone",
+            "count": 5
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.kubejs.the_beginning.gather_cobblestone.description"
+    },
+    "frame": "task",
+    "icon": {
+      "count": 1,
+      "id": "minecraft:cobblestone"
+    },
+    "title": {
+      "translate": "advancement.kubejs.the_beginning.gather_cobblestone.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_cobblestone"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

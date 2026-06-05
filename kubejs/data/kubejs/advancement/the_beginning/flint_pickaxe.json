@@ -1,0 +1,34 @@
+{
+  "parent": "kubejs:the_beginning/crafting_table",
+  "criteria": {
+    "has_flint_pickaxe": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "primity:flint_pickaxe"
+          }
+        ]
+      }
+    }
+  },
+  "display": {
+    "description": {
+      "translate": "advancement.kubejs.the_beginning.flint_pickaxe.description"
+    },
+    "frame": "task",
+    "icon": {
+      "count": 1,
+      "id": "primity:flint_pickaxe"
+    },
+    "title": {
+      "translate": "advancement.kubejs.the_beginning.flint_pickaxe.title"
+    }
+  },
+  "requirements": [
+    [
+      "has_flint_pickaxe"
+    ]
+  ],
+  "sends_telemetry_event": false
+}
